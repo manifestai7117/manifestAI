@@ -337,7 +337,7 @@ const CIRCLE_DATA = [
    CLAUDE API HELPER
 ───────────────────────────────────────────── */
 async function callClaude(messages, systemPrompt, maxTokens = 600) {
-  const key = process.env.REACT_APP_ANTHROPIC_KEY || import.meta?.env?.VITE_ANTHROPIC_KEY || "";
+  const key = process.env.REACT_APP_ANTHROPIC_KEY || "";
   const res = await fetch(API, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
